@@ -13,6 +13,7 @@ A minimalistic React web application for tracking your spending with categories,
 - **Notes**: Add optional notes (max 140 characters)
 - **Spending List**: View all your recorded expenses
 - **Category Filtering**: Filter expenses by category with totals
+- **Hello World**
 
 ### Future Features 🚧
 The following features have comprehensive test coverage but are not yet implemented:
